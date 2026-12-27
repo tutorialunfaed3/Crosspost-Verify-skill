@@ -1,0 +1,4 @@
+name: social_publishing_crosspost_verify
+title: Verify destinations, upload budgets, crossposts and failed schedules
+description: Verify the signed-in destination identity before publishing to any network, gate name, handle and username changes on explicit confirmation, budget multi-item release days against each destination daily upload limit, verify crossposted posts on both networks after each slot, treat a scheduled crosspost still missing after its lag window as failed, and recover it by manual reposting on the source network without duplicates.
+category: Business
